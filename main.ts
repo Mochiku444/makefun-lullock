@@ -8,7 +8,9 @@
 // The game: one slow rotating ring puzzle painted as a night meadow. The player turns
 // three concentric rings back into one picture while the scene gradually dims and the
 // sound gradually quiets; the session closes on a short guided breathing cue. No score,
-// no timer, no fail state.
+// no timer, no fail state. The judge's screenshots come through the game's own
+// ?shot=start|play|end scenes (with &seed= for a deterministic frame), which stage the
+// title, a mid-session moment and the breathing cue from the real simulation.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:

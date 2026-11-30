@@ -19,6 +19,16 @@ Serve the `game/` folder with any static file server and open `index.html`
 - A ring that comes home settles with a soft chime and a faint glow.
 - **M** or the speaker button mutes the sound.
 
+## How the evening settles
+
+The dimming is the clock. Across roughly five minutes the light eases from soft
+evening to night and the pad underneath the scene grows quieter in step; stars come
+out as it darkens. Settling each ring home also lets the evening deepen a little, so
+a finished picture and a finished evening arrive together. Either way the session
+ends the same way: a few quiet seconds on the whole picture, then the breathing cue —
+breathe in, hold, breathe out, three times — and a dark screen that simply says
+good night.
+
 ## Hand-in
 
 `node main.ts` copies `game/` and `screenshots/` to `/output` and writes the dossier
