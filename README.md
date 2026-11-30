@@ -1,0 +1,26 @@
+# Lullock — the bedtime puzzle that dims you to sleep
+
+A calm wind-down puzzle for desktop Chrome. One slow rotating puzzle: three concentric
+rings painted as a night meadow, turned gently back into a single picture while the
+scene gradually dims and the sound gradually quiets. When the picture is whole — or
+when the evening has fully settled — the session closes on a short guided breathing
+cue, then a quiet good night.
+
+No score. No timer. No fail state. Nothing to win; just a slower few minutes.
+
+## Play
+
+Serve the `game/` folder with any static file server and open `index.html`
+(for example `node serve.ts` from this repository, then open http://localhost:8080).
+
+- Click **Begin** (or press Space) to start; sound begins with that gesture.
+- Drag a ring with the mouse to turn it, slowly. Or select a ring with ↑ / ↓ and turn
+  it with ← / →. The scroll wheel turns the selected ring a little at a time.
+- A ring that comes home settles with a soft chime and a faint glow.
+- **M** or the speaker button mutes the sound.
+
+## Hand-in
+
+`node main.ts` copies `game/` and `screenshots/` to `/output` and writes the dossier
+the judge reads. Everything the game loads is a file under `game/`; it makes no
+network requests.
